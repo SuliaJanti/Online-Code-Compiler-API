@@ -1,0 +1,5 @@
+node_modules/
+.env
+docker/python-runner/__pycache__/
+docker/python-runner/temp/
+*.log
