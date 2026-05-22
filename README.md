@@ -1,7 +1,5 @@
 
----
 
-```markdown
 #  Online Code Compiler API  
 A lightweight, Docker‑powered code execution engine built with Node.js.  
 It safely runs user‑submitted code inside isolated containers and returns the output through a clean REST API.
@@ -30,7 +28,7 @@ It safely runs user‑submitted code inside isolated containers and returns the 
 ## Project Structure
 
 ```
-online-code-compiler-api/
+online-code-compiler-api
 │
 ├── src/
 │   ├── api/
@@ -56,7 +54,6 @@ online-code-compiler-api/
 ├── package.json
 └── README.md
 ```
-
 ---
 
 ## Installation
